@@ -1,0 +1,12 @@
+import math
+
+math.ceil #Para arredondar
+math.pi #Valor de Pi
+
+
+
+
+x:.2f #Para ter apenas 2 casas decimais
+
+
+
