@@ -1,8 +1,6 @@
-
+#nao imprime direto, serve para guardar informação
 def retornar(filme):
     return f"o nome do filme é {filme}"
-
-
 
 
 def dobro(n):
@@ -29,4 +27,4 @@ dobro(2222)
 
 retornar("NicolasZe")#nao aparece por nao ter print
 
-print(retornar("nicolas"))
+print(retornar("nicolasjacu"))#aqui eu coloquei o print
